@@ -2,7 +2,7 @@
 
 **Authors:** M. Ellesse Lauer, Melanie Gibson, J. Dylan Maddox, Daniella Ray, Natalie M. Schrey, Elizabeth Louise Sheldon, Cedric Zimmer, Lynn B. Martin, and Aaron W. Schrey
 
-**Journal:** Journal of Experimental Biology (in review)
+**Journal:** Journal of Experimental Biology, [doi: 10.1242/jeb.252669](https://doi.org/10.1242/jeb.252669)
 
 **DOI:** 10.5281/zenodo.19872493
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-This repository contains data and code supporting the analyses reported in Lauer et al. (in review). We investigated whether DNA methylation in the putative promoter of *Toll-like Receptor-04* (*TLR4*) was associated with resistance to pathogenic *Salmonella enterica* infection in house sparrows (*Passer domesticus*). Binary DNA methylation was quantified across five CpG sites (CG01–CG05) in blood at seven time points during a 14-day experimental infection, and in liver, blood, and spleen at euthanasia.
+This repository contains data and code supporting the analyses reported in Lauer et al. (2026). We investigated whether DNA methylation in the putative promoter of *Toll-like Receptor-04* (*TLR4*) was associated with resistance to pathogenic *Salmonella enterica* infection in house sparrows (*Passer domesticus*). Binary DNA methylation was quantified across five CpG sites (CG01–CG05) in blood at seven time points during a 14-day experimental infection, and in liver, blood, and spleen at euthanasia.
 
 Three Bayesian generalized linear mixed models (GLMMs) were fit using the `brms` package in R v4.5.0:
 
@@ -149,7 +149,7 @@ Full session info including all loaded packages and versions is printed at the e
 
 ## Citation
 
-Lauer ME, Gibson M, Maddox JD, Ray D, Schrey NM, Sheldon EL, Zimmer C, Martin LB, Schrey AW. (in review). DNA methylation is related to bacterial burden and differs among tissues in infected house sparrows. *Journal of Experimental Biology*.
+Lauer ME, Gibson M, Maddox JD, Ray D, Schrey NM, Sheldon EL, Zimmer C, Martin LB, Schrey AW. (2026). DNA methylation is related to bacterial burden and differs among tissues in infected house sparrows. *Journal of Experimental Biology*. https://doi.org/10.1242/jeb.252669
 
 ---
 
